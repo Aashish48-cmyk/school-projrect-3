@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VLTG — Luxury Fashion</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── LOADER ── -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-logo">VLTG</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">VLTG</a>
+      <ul class="nav-links">
+        <li><a href="#products" class="nav-link">Collection</a></li>
+        <li><a href="#featured" class="nav-link">Featured</a></li>
+        <li><a href="#trending" class="nav-link">Trending</a></li>
+        <li><a href="#limited" class="nav-link">Limited</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="nav-icon-btn search-toggle" id="searchToggle" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-icon-btn cart-toggle" id="cartToggle" aria-label="Cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#products" class="mob-link">Collection</a>
+      <a href="#featured" class="mob-link">Featured</a>
+      <a href="#trending" class="mob-link">Trending</a>
+      <a href="#limited" class="mob-link">Limited</a>
+    </div>
+  </nav>
+
+  <!-- ── SEARCH OVERLAY ── -->
+  <div class="search-overlay" id="searchOverlay">
+    <button class="search-close" id="searchClose">✕</button>
+    <div class="search-content">
+      <p class="search-label">SEARCH</p>
+      <input type="text" class="search-input" id="searchInput" placeholder="Type to find your style…" autocomplete="off" />
+      <div class="search-results" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- ── CART PANEL ── -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3>YOUR BAG</h3>
+      <button class="cart-close-btn" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <span>Your bag is empty</span>
+        <p>Add items to get started</p>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span class="cart-total-price" id="cartTotal">$0</span>
+      </div>
+      <button class="btn-checkout">CHECKOUT</button>
+    </div>
+  </aside>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">NEW SEASON 2025</div>
+      <h1 class="hero-headline">
+        <span class="hero-line" data-text="WEAR">WEAR</span>
+        <span class="hero-line italic" data-text="THE">THE</span>
+        <span class="hero-line" data-text="FUTURE">FUTURE</span>
+      </h1>
+      <p class="hero-sub">Curated streetwear from the world's most iconic brands — Nike, Adidas, Puma &amp; Zara.</p>
+      <div class="hero-cta-group">
+        <a href="#products" class="btn-hero">SHOP NOW</a>
+        <a href="#featured" class="btn-hero-ghost">EXPLORE LOOKBOOK</a>
+      </div>
+    </div>
+    <div class="hero-marquee">
+      <div class="marquee-track">
+        <span>NIKE</span><span>·</span><span>ADIDAS</span><span>·</span><span>PUMA</span><span>·</span><span>ZARA</span><span>·</span>
+        <span>NIKE</span><span>·</span><span>ADIDAS</span><span>·</span><span>PUMA</span><span>·</span><span>ZARA</span><span>·</span>
+        <span>NIKE</span><span>·</span><span>ADIDAS</span><span>·</span><span>PUMA</span><span>·</span><span>ZARA</span><span>·</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── STATS ── -->
+  <section class="stats-bar">
+    <div class="stat"><span class="stat-num" data-target="50000">0</span><span class="stat-label">Happy Clients</span></div>
+    <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">Premium Brands</span></div>
+    <div class="stat"><span class="stat-num" data-target="200">0</span><span class="stat-label">Collections</span></div>
+    <div class="stat"><span class="stat-num" data-target="99">0</span><span class="stat-label">% Satisfaction</span></div>
+  </section>
+
+  <!-- ── PRODUCTS ── -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <p class="section-tag">THE COLLECTION</p>
+      <h2 class="section-title">SHOP ALL STYLES</h2>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="filter-group">
+        <span class="filter-label">BRAND</span>
+        <div class="filter-pills" id="brandFilters">
+          <button class="pill active" data-brand="all">All</button>
+          <button class="pill" data-brand="Nike">Nike</button>
+          <button class="pill" data-brand="Adidas">Adidas</button>
+          <button class="pill" data-brand="Puma">Puma</button>
+          <button class="pill" data-brand="Zara">Zara</button>
+        </div>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">CATEGORY</span>
+        <div class="filter-pills" id="categoryFilters">
+          <button class="pill active" data-cat="all">All</button>
+          <button class="pill" data-cat="Shoes">Shoes</button>
+          <button class="pill" data-cat="Shirts">Shirts</button>
+          <button class="pill" data-cat="Jackets">Jackets</button>
+          <button class="pill" data-cat="Pants">Pants</button>
+          <button class="pill" data-cat="T-Shirts">T-Shirts</button>
+          <button class="pill" data-cat="Tops">Tops</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="products-grid" id="productsGrid"></div>
+    <div class="no-results" id="noResults" style="display:none">
+      <p>No products match your filters.</p>
+    </div>
+  </section>
+
+  <!-- ── FEATURED ── -->
+  <section class="featured-section" id="featured">
+    <div class="section-header">
+      <p class="section-tag">HANDPICKED</p>
+      <h2 class="section-title">FEATURED DROPS</h2>
+    </div>
+    <div class="featured-grid" id="featuredGrid"></div>
+  </section>
+
+  <!-- ── TRENDING ── -->
+  <section class="trending-section" id="trending">
+    <div class="trending-inner">
+      <div class="section-header light">
+        <p class="section-tag">RIGHT NOW</p>
+        <h2 class="section-title">TRENDING</h2>
+      </div>
+      <div class="trending-scroll" id="trendingScroll"></div>
+    </div>
+  </section>
+
+  <!-- ── LIMITED EDITION BANNER ── -->
+  <section class="limited-banner" id="limited">
+    <div class="limited-content">
+      <p class="limited-tag">EXCLUSIVE DROP</p>
+      <h2 class="limited-title">LIMITED EDITION</h2>
+      <p class="limited-sub">Only 100 pieces worldwide. Once they're gone, they're gone forever.</p>
+      <div class="countdown" id="countdown">
+        <div class="cd-block"><span class="cd-num" id="cd-h">00</span><span class="cd-lbl">HRS</span></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-block"><span class="cd-num" id="cd-m">00</span><span class="cd-lbl">MIN</span></div>
+        <span class="cd-sep">:</span>
+        <div class="cd-block"><span class="cd-num" id="cd-s">00</span><span class="cd-lbl">SEC</span></div>
+      </div>
+      <a href="#products" class="btn-limited">CLAIM YOUR PIECE</a>
+    </div>
+    <div class="limited-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+  </section>
+
+  <!-- ── NEWSLETTER ── -->
+  <section class="newsletter-section">
+    <div class="newsletter-inner">
+      <p class="section-tag">JOIN THE MOVEMENT</p>
+      <h2 class="newsletter-title">STAY AHEAD OF THE CURVE</h2>
+      <p class="newsletter-sub">Early access drops, exclusive offers and curated style tips — directly to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" class="newsletter-input" placeholder="your@email.com" required />
+        <button type="submit" class="btn-newsletter">SUBSCRIBE</button>
+      </form>
+      <div class="newsletter-success" id="newsletterSuccess">✓ You're in. Welcome to the movement.</div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">VLTG</span>
+        <p>Curated luxury streetwear for the bold and the relentless.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link">IG</a>
+          <a href="#" class="social-link">TW</a>
+          <a href="#" class="social-link">TK</a>
+          <a href="#" class="social-link">YT</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>SHOP</h4>
+        <a href="#">New Arrivals</a>
+        <a href="#">Shoes</a>
+        <a href="#">Jackets</a>
+        <a href="#">Accessories</a>
+      </div>
+      <div class="footer-col">
+        <h4>BRANDS</h4>
+        <a href="#">Nike</a>
+        <a href="#">Adidas</a>
+        <a href="#">Puma</a>
+        <a href="#">Zara</a>
+      </div>
+      <div class="footer-col">
+        <h4>HELP</h4>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 VLTG. All rights reserved.</span>
+      <span>Privacy · Terms · Cookies</span>
+    </div>
+  </footer>
+
+  <!-- ── PRODUCT MODAL ── -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="product-modal" id="productModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-inner" id="modalInner"></div>
+  </div>
+
+  <!-- ── TOAST ── -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
